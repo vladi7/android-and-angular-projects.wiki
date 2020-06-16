@@ -3,7 +3,8 @@ I encountered some issues. I was always bad with determining what to use: paddin
 Both of the parts I coded used Bootstrap, and the first one used jQuery. 
 
 # Part 1(Rock-Paper-Scissors Game)
-In my opinion, this task was the hardest of this ICP. I do believe I created a nice game, I used many features of the bootstrap that I have not used before. 
+In my opinion, this task was the hardest of this ICP. I do believe I created a nice game, I used many features of the bootstrap that I have not used before.
+ 
 This is how the game looks at each step along with all the code:
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-1.PNG)
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-2.PNG)
