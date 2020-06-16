@@ -26,7 +26,11 @@ After either a human or a computer scores 3 points, the winner of the whole matc
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-8.PNG)
 
 ## Important Code Snippets
-
+The history of the game is done using different kind of alerts from bootstrap and an example of it is:
+`<div id="win_message" class="alert alert-success alert-dismissible fade in">
+    <a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
+    <strong>You WON the round, CONGRATS!</strong>
+</div>`
 
 
 
