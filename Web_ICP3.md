@@ -75,3 +75,24 @@ We also had to make the page responsive with Bootstrap. The following is the res
 I believe that is really close to the goal picture. The page is also responsive, and that is how that mobile version looks like:
 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part2-2.PNG)
+
+As we can see, the content moved from the sides to the center of the page, which was done with the following css:
+
+@media (min-width: 50em) {
+
+    .text_top {
+        text-align: right;
+    }
+
+    .logo_myself {
+        text-align: left;
+    }
+
+}
+
+@media (max-width: 50em) {
+
+    .text_top, .logo_myself {
+        text-align: center;
+    }
+}
