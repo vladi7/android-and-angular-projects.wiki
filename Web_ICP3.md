@@ -5,19 +5,19 @@ Both of the parts I coded used Bootstrap, and the first one used jQuery.
 # Part 1(Rock-Paper-Scissors Game)
 In my opinion, this task was the hardest of this ICP. I do believe I created a nice game, I used many features of the bootstrap that I have not used before.
  
-The following screenshots describe how the game looks at each step along with all the code:
+### The following screenshots describe how the game looks at each step along with all the code:
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-1.PNG)
 
-As you may see, the UI consists of 5 buttons. One of this buttons disappear after the game starts.
+### As you may see, the UI consists of 5 buttons. One of this buttons disappear after the game starts.
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-2.PNG)
 
-The UI also has the score board, and the history of games(not matches). 
+### The UI also has the score board, and the history of games(not matches). 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-3.PNG)
 
-Each history entry can be removed manually or all the entries will be automatically removed when the new game starts. 
+### Each history entry can be removed manually or all the entries will be automatically removed when the new game starts. 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-4.PNG)
 
-I believe that messages to the user are important for each game, so I made them really different for each event. Below is the rest of the screenshots:
+### I believe that messages to the user are important for each game, so I made them really different for each event. Below is the rest of the screenshots:
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-5.PNG)
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-6.PNG)
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-7.PNG)
