@@ -32,19 +32,19 @@ I cannot paste the html code as github wiki converts it to the actual output, ho
 `$("#win_message").clone().appendTo("#history_container").fadeIn();`
 
 I also increase the size of rock, paper, and scissors when a user hover over them. I use two jQuery functions for that, even though I know that there is a function exists that contains both of this functions, I just think that is more readable to leave separate events when the mouse enters the borders of the buttons and leaves them. The code snippet of how I did that is below:
-`$.fn.hoveringIn = function (id) {`
-        `$('#' + id).addClass("select_element");`
-    `}`
-    `$.fn.hoveringOut = function (id) {`
-        `$('#' + id).removeClass("select_element");`
-    `}`
-    `$(".choice").mouseenter(function () {`
-        `$.fn.hoveringIn(this.id);`
-    `});`
-    `$(".choice").mouseleave(function () {`
-        `$.fn.hoveringOut(this.id);`
-    `});`
 
+`$.fn.hoveringIn = function (id) {
+        $('#' + id).addClass("select_element");
+    }
+    $.fn.hoveringOut = function (id) {
+        $('#' + id).removeClass("select_element");
+    }
+    $(".choice").mouseenter(function () {
+        $.fn.hoveringIn(this.id);
+    });
+    $(".choice").mouseleave(function () {
+        $.fn.hoveringOut(this.id);
+    });`
 
 
 
