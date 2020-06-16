@@ -28,6 +28,9 @@ After either a human or a computer scores 3 points, the winner of the whole matc
 ## Important Code Snippets
 The history of the game is done using different kind of alerts from bootstrap and an example of it was found at https://www.w3schools.com/bootstrap/bootstrap_alerts.asp
 
+I cannot paste the html code as github wiki converts it to the actual output, however, I do want to mention that I create all kind of message with alerts, and then I created an empty div called history. Each time I need to display a message, I clone it inside this history div, with the following javascript command(just an example):
+`$("#win_message").clone().appendTo("#history_container").fadeIn();`
+
 
 
 
