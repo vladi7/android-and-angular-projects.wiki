@@ -68,4 +68,5 @@ In this part we had to create a page that looked very closely like the image pro
 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/part2/Web_Lesson3/InClassProgramming/RWD%20Task/imgs/goal.PNG)
 
+We also had to make the page responsive with Bootstrap. The following is the result I got:
 
