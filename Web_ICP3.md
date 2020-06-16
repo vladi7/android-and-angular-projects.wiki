@@ -64,6 +64,8 @@ As of CSS, I use flex and also set the background color for the actual game.
 
 
 # Part 2(Portfolio)
+In this part we had to create a page that looked very closely like the image provided. We could use our images instead of the provided ones. The example looks like this:
 
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/part2/Web_Lesson3/InClassProgramming/RWD%20Task/imgs/goal.PNG)
 
 
