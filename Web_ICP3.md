@@ -96,3 +96,15 @@ As we can see, the content moved from the sides to the center of the page, which
             text-align: center;
         }
     }
+
+We also had to decide which font is being used, and I found that Lato is the closest to the actual goal.
+ 
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part2-3.PNG)
+
+And the rest of the css code can be found below:
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part2-4.PNG)
+
+# Conclusion
+
+Overall, this was a great lesson on how to use javascript and bootstrap. I find that using the jQuery is a lot easier than just javascript so I decided to use it instead. In this lesson, I learned how to use Bootstrap as well as refreshed on how to use jQuery. I also finally figured out how to deal with margin, border, and padding which always has been the greatest problem to me. 
