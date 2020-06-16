@@ -19,9 +19,14 @@ In my opinion, this task was the hardest of this ICP. I do believe I created a n
 
 ### I believe that messages to the user are important for each game, so I made them really different for each event. Below is the rest of the screenshots:
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-5.PNG)
+
+After either a human or a computer scores 3 points, the winner of the whole match determined and the log is added to the history. Also, the start new game button appears again. 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-6.PNG)
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-7.PNG)
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/part1-8.PNG)
+
+## Important Code Snippets
+
 
 
 
