@@ -78,21 +78,21 @@ I believe that is really close to the goal picture. The page is also responsive,
 
 As we can see, the content moved from the sides to the center of the page, which was done with the following css:
 
-@media (min-width: 50em) {
-
-    .text_top {
-        text-align: right;
+    @media (min-width: 50em) {
+    
+        .text_top {
+            text-align: right;
+        }
+    
+        .logo_myself {
+            text-align: left;
+        }
+    
     }
-
-    .logo_myself {
-        text-align: left;
+    
+    @media (max-width: 50em) {
+    
+        .text_top, .logo_myself {
+            text-align: center;
+        }
     }
-
-}
-
-@media (max-width: 50em) {
-
-    .text_top, .logo_myself {
-        text-align: center;
-    }
-}
