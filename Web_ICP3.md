@@ -27,10 +27,10 @@ After either a human or a computer scores 3 points, the winner of the whole matc
 
 ## Important Code Snippets
 The history of the game is done using different kind of alerts from bootstrap and an example of it is:
-<div id="win_message" class="alert alert-success alert-dismissible fade in">
+"<div id="win_message" class="alert alert-success alert-dismissible fade in">
     <a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
     <strong>You WON the round, CONGRATS!</strong>
-</div>
+</div>"
 
 
 
