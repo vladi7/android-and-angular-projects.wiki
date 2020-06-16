@@ -56,6 +56,14 @@ I also increase the size of rock, paper, and scissors when a user hover over the
 
     });
 
+To empty the container I use ` $('#history_container').empty();` , which removes everything from the history_container tag.
+
+All other code is pretty normal, and can be found at: https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP3/part1/js/main.js
+
+As of CSS, I use flex and also set the background color for the actual game. 
+
+
+# Part 2(Portfolio)
 
 
 
