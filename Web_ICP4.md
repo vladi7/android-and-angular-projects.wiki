@@ -81,6 +81,28 @@ This ICP presented multiple challenges to me. While the first part was very stra
         return xhttp;
     }
 
+However, a synchronous call is not good for the user experience, so I used asynchronous calls to call the REST service and get the response in JSON format with jquery. The following is a code snippet of that: 
+
+    $.ajax({
+            url: "https://api.github.com/users/" + $('#username').val(),
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded'
+            },
+            type: "GET", /* or type:"GET" or type:"PUT" */
+            dataType: "json",
+            data: {},
+            success: function (result) {
+                console.log(result);
+                showUser(result);
+                $("#success").text("time: " + getCurrentTime() + " Username searched: " + $('#username').val());
+                $("#success_message").clone().appendTo("#history_container").fadeIn();
+                $('#history_container div a').fadeIn();
+            },
+            error: function () {
+                noSuchUser($('#username').val());
+                clearOutput();
+            }
+        });
 
 
 
