@@ -104,5 +104,22 @@ However, a synchronous call is not good for the user experience, so I used async
             }
         });
 
+I also use the time for the log, and get it with the following method: 
 
+    function getCurrentTime() {
+        var today = new Date();
+        var cHour = today.getHours();
+        var cMin = today.getMinutes();
+        var cSec = today.getSeconds();
+        return cHour+ ":" + cMin+ ":" +cSec;
+    }
+
+And finally, I use the same concept of logging as I used in the previous ICP. And I add it like that: 
+
+    $("#error").text("time: " + getCurrentTime() + " Username searched: " + username+" NOT FOUND!");
+    $("#error_message").clone().appendTo("#history_container").fadeIn();
+    $('#history_container div a').fadeIn();
+
+## What I learned in this ICP
+I refreshed how to use jQuery and ajax calls. The concept of ajax call was always hard for me, the only comparison I have between web and desktop programming is using thread and running them in parallel.
 
