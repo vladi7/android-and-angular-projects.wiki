@@ -13,7 +13,7 @@ The second screenshot shows the css and the output when hovering over the image.
 The last screenshot shows the jQuery code for the hovering in and hovering out as well as another image for main picture. 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/1-3.PNG)
 
-And the following are the code snippets on how I did the hovering in and out exactly. 
+And the following is the code snippet on how I did the hovering in and out exactly. 
 
     function upDate(previewPic) {
         /* In this function you should
@@ -52,5 +52,35 @@ This part was not as straight forward as the first one. I had to create a github
 
 This screenshot show the UI without any search yet, and some html code. Please note in the html code I use the same tactics which I learned in the previous ICP to store the log, in this case the search log. Since I do not have persistent storage yet, the log is going to be destroyed each time the page is updated. 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/2-1.PNG)
+
+The next screenshot shows the css code and the output after the first search is run:
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/2-2.PNG)
+
+And the following screenshots shows what happens when the user was not found, as you can see the message is displayed in the log. I believe that is a clearer way of displaying this. Also, you may find the portion of jQuery code there.
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/2-3.PNG)
+
+The next screenshot shows another user and another portion of jQuery:
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/2-4.PNG)
+
+And the last screenshot is about the last portion of jQuery code as well as the last search. Also, please note that the log entries can be dismissed.
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/2-5.PNG)
+
+## Challenges
+This ICP presented multiple challenges to me. While the first part was very straight forward, the second part presented me with a few challenges. First of all, asynchronous and synchronous calls. The way the javascript code was structured in the assignment, was not consistent with asynchronous implementation, because in this case the code will run in parallel and the output of the function is going to be undefined. I solved that problem by using a synchronous call as it is shows at the below code snippet.
+
+    function getGithubInfo(user) {
+        //1. Create an instance of XMLHttpRequest class and send a GET request using it.
+        // The function should finally return the object(it now contains the response!)
+    //var object = $.get("https://api.github.com/users/" +user);
+    //console.log(object);
+        var xhttp = new XMLHttpRequest();
+        xhttp.open('GET', "https://api.github.com/users/" + user, false);
+        xhttp.send();
+        var json = xhttp.responseText;
+        console.log(xhttp);
+        return xhttp;
+    }
+
+
 
 
