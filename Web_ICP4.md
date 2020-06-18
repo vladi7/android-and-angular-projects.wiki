@@ -10,5 +10,34 @@ The first screenshot shows the html and default screen without hovering.
 The second screenshot shows the css and the output when hovering over the image.
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/1-2.PNG)
 
-The last screenshot shows the jQuery code for the hovering in and hovering out. 
+The last screenshot shows the jQuery code for the hovering in and hovering out as well as another image for main picture. 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/1-3.PNG)
+
+And the following are the code snippets on how I did the hovering in and out exactly. 
+
+    function upDate(previewPic) {
+        /* In this function you should
+           1) change the url for the background image of the div with the id = "image"
+           to the source file of the preview image
+    
+           2) Change the text  of the div with the id = "image"
+           to the alt text of the preview image
+           */
+    //get the link of the image and set the main image url to it using css.
+        var link = $(previewPic).attr("src");
+        $("#image").css("background-image", "url("+link+")");
+    //set the text of alt to the text of the image
+        var text = $(previewPic).attr("alt");
+        $("#image").text(text);
+    }
+
+
+
+# Part 2(Github User Finder)
+
+This part was not as straight forward as the first one. I had to create a github user finder. My first intention was to make ajax requests each time the input is entered, but I quickly ran out of ajax requests that were permitted in one hour(only 60). So I decided to have a button instead to start the search. Alternatively, one can also use the "return" on the keyboard.
+
+This screenshot show the UI without any search yet, and some html code. Please note in the html code I use the same tactics which I learned in the previous ICP to store the log, in this case the search log. Since I do not have persistent storage yet, the log is going to be destroyed each time the page is updated. 
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP4/Screenshots/2-1.PNG)
+
+
