@@ -22,5 +22,22 @@ The next screenshot is about html code for the TODO list as well as the user int
 After that, I would like to demonstrate AppComponent, which is in my opinion is like java main class.You may also see the interface for the ToDo list.
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-3.PNG)
 
+The next one also demonstrates typescript code for the current time and methods for the todo list.
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-4.PNG)
+
+After that, let me show you the actual countdown timer javascript code:
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-5.PNG)
+
+And the next code, which I took inspiration from https://code.tutsplus.com/series/creating-a-blogging-app-using-angular-mongodb--cms-1249 , is basically a fake api class that will let me talk to the database when it is installed. Right now it only mimics it using the list to store the todo items. After refreshing the page they disappear as we need a persistent data storage.
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-6.PNG)
+
+And this one just shows the last part of a fake api caller: 
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-7.PNG)
+
+And the last screenshot is something I am proud about, my first angular app that hosted on a public webpage using firebase! I have deployed the website on tomcat with java servlets, but the deployment to the firebase was a lot easier and smoother. 
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-8.PNG)
+
+
+
 
 
