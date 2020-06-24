@@ -37,6 +37,16 @@ And this one just shows the last part of a fake api caller:
 And the last screenshot is something I am proud about, my first angular app that hosted on a public webpage using firebase! I have deployed the website on tomcat with java servlets, but the deployment to the firebase was a lot easier and smoother. 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-8.PNG)
 
+## Important code snippets
+
+The following is how I used datepicker:
+
+<input class="form-control"
+             a2e-datetimepicker
+             [(ngModel)]="dateTo"
+             [options]="a2eOptions"
+             (onClick)="addTimer()"
+      />
 
 
 
