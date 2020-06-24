@@ -42,51 +42,89 @@ And the last screenshot is something I am proud about, my first angular app that
 The following is how I used datepicker:
 
 `<input class="form-control"`
+
              `a2e-datetimepicker`
+
              `[(ngModel)]="dateTo"`
+
              `[options]="a2eOptions"`
+
              `(onClick)="addTimer()"`
+
       `/>`
 
 
 `  addTimer(){`
+
     `this.hideText = true;`
+
     `interval(100).pipe(map((x) => {`
+
       `this.diff = Math.floor((this.dateTo - new Date().getTime()) / 1000);`
+
     `})).subscribe((x) => {`
+
       `if (this.getDays(this.diff) < 0){`
+
         `this.days = 0 + ' days';`
+
         `this.hours = 0 + ' hours';`
+
         `this.minutes = 0 + ' minutes';`
+
         `this.seconds = 0 + ' seconds';`
+
       `}`
+
       `else {`
+
         `this.days = this.getDays(this.diff) + ' days';`
+
         `this.hours = this.getHours(this.diff) + ' hours';`
+
         `this.minutes = this.getMinutes(this.diff) + ' minutes';`
+
         `this.seconds = this.getSeconds(this.diff) + ' seconds';`
+
       `}`
+
     `});`
+
   `}`
 
 The next code shows how I used Injectable for fake api caller: 
 
 `@Injectable({`
+
   `providedIn: 'root'`
+
 `})`
+
 `export class DataService {`
+
   `id = 0;`
 
   `items: Item[] = [];`
+
   `// A service to mimic a real application with database and REST api calls`
+
   `constructor() {`
+
   `}`
+
   `// adding and item`
+
   `addItem(item: Item): DataService {`
+
     `if (!item.id) {`
+
       `item.id = ++this.id;`
+
     `}`
+
     `this.items.push(item);`
+
     `return this;`
+
   `}`
 
