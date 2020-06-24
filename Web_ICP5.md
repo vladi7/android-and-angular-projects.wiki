@@ -41,12 +41,12 @@ And the last screenshot is something I am proud about, my first angular app that
 
 The following is how I used datepicker:
 
-<input class="form-control"
-             a2e-datetimepicker
-             [(ngModel)]="dateTo"
-             [options]="a2eOptions"
-             (onClick)="addTimer()"
-      />
+`<input class="form-control"`
+             `a2e-datetimepicker`
+             `[(ngModel)]="dateTo"`
+             `[options]="a2eOptions"`
+             `(onClick)="addTimer()"`
+      `/>`
 
 
 
