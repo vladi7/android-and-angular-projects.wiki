@@ -1,2 +1,16 @@
 # ToDo List Integrated with a Countdown Timer and Clock
 
+
+## Description
+In this lesson, I learned the basics of using Angular CLI. In particular, I created an app that has clock, countdown timer, and to do list. 
+My idea was inspired by existing plugin called Momentum, and I wanted to created something useful and free for personal usage, since some features of Momentum are paid(countdown for example). 
+
+I also hosted the website on Firebase and here is the link: https://todotimer-82bf0.firebaseapp.com/
+
+I am really new to angular, so in achieving my goal I used a combination of many online articles in order to learn how to make a website using angular. 
+I also used some code that I found online to save some time, like the conversion of Date.now to Days, hours, minutes, and seconds. 
+
+In the next section of this wiki, I will describe the actual implementation details.
+
+## Screenshots and Explanation 
+
