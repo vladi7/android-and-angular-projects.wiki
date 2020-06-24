@@ -49,8 +49,6 @@ The following is how I used datepicker:
       `/>`
 
 
-// adds a timer when the calendar is clicked. Starts the timer when a date greater than now is chosen.
-
 `  addTimer(){`
     `this.hideText = true;`
     `interval(100).pipe(map((x) => {`
@@ -69,5 +67,26 @@ The following is how I used datepicker:
         `this.seconds = this.getSeconds(this.diff) + ' seconds';`
       `}`
     `});`
+  `}`
+
+The next code shows how I used Injectable for fake api caller: 
+
+`@Injectable({`
+  `providedIn: 'root'`
+`})`
+`export class DataService {`
+  `id = 0;`
+
+  `items: Item[] = [];`
+  `// A service to mimic a real application with database and REST api calls`
+  `constructor() {`
+  `}`
+  `// adding and item`
+  `addItem(item: Item): DataService {`
+    `if (!item.id) {`
+      `item.id = ++this.id;`
+    `}`
+    `this.items.push(item);`
+    `return this;`
   `}`
 
