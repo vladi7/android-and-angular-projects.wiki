@@ -128,3 +128,18 @@ The next code shows how I used Injectable for fake api caller:
 
   `}`
 
+### I am really sorry for my code snippets, I don't know how to provide them for TypeScript. 
+
+## Learnings and Issues with the lesson
+
+As I mentioned prior, I am really new to angular. I have some web development experience, but never had any experience with angular. 
+So, honestly, everything about TypeScript was new to me. I learned how to make services, components, how to import things with Node Package Manager, how to update variables on the page(data binding), how to use third party apps like DateTime picker, and a lot more. 
+
+I had encountered some problems. FIrst of all, I did not know how to create the project. I follow my intuition, and create angular cli project with Web Storm. After that, I had to google how to start the project, but the answer was simple, right click on package.json and show npm scripts. After that, I double clicked start and that was it. 
+
+My next issue was to find what files I actually write in. The main index.html file was almost empty, but I certainly did see the welcoming messages from Angular.Cli, so I knew that had to come from somewhere. I discovered app folder, and inside I found another html. I knew that was what I needed! I also discovered some files with .ts extension, and after thinking realized - that what they call TYPESCRIPT! I found two type, one had spec in it. QUickly realized that was for testing, I got to work. And the above certainly was the hardest part, everything else is pretty easy, except for learning how Injectable works. 
+
+After my project was done, I decided to deploy it to firebase. I struggled 10 minutes before achieving what I wanted to see. For that, of course, I had to built a deployment build.
+
+Anyway, I learned a lot in this lesson and hope I will learn even more in the next ones.
+
