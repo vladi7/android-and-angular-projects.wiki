@@ -16,3 +16,11 @@ In the next section of this wiki, I will describe the actual implementation deta
 The first screenshot is about the starting user interface as well as html code for the countdown timer.
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-1.PNG)
 
+The next screenshot is about html code for the TODO list as well as the user interface for the countdown timer.
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-2.PNG)
+
+After that, I would like to demonstrate AppComponent, which is in my opinion is like java main class.You may also see the interface for the ToDo list.
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-3.PNG)
+
+
+
