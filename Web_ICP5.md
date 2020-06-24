@@ -13,4 +13,6 @@ I also used some code that I found online to save some time, like the conversion
 In the next section of this wiki, I will describe the actual implementation details.
 
 ## Screenshots and Explanation 
+The first screenshot is about the starting user interface as well as html code for the countdown timer.
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP5/Screenshots/1-1.PNG)
 
