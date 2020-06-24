@@ -50,6 +50,7 @@ The following is how I used datepicker:
 
 
 // adds a timer when the calendar is clicked. Starts the timer when a date greater than now is chosen.
+
   addTimer(){
     this.hideText = true;
     interval(100).pipe(map((x) => {
