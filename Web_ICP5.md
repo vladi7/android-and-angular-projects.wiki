@@ -49,5 +49,24 @@ The following is how I used datepicker:
       `/>`
 
 
-
+// adds a timer when the calendar is clicked. Starts the timer when a date greater than now is chosen.
+  addTimer(){
+    this.hideText = true;
+    interval(100).pipe(map((x) => {
+      this.diff = Math.floor((this.dateTo - new Date().getTime()) / 1000);
+    })).subscribe((x) => {
+      if (this.getDays(this.diff) < 0){
+        this.days = 0 + ' days';
+        this.hours = 0 + ' hours';
+        this.minutes = 0 + ' minutes';
+        this.seconds = 0 + ' seconds';
+      }
+      else {
+        this.days = this.getDays(this.diff) + ' days';
+        this.hours = this.getHours(this.diff) + ' hours';
+        this.minutes = this.getMinutes(this.diff) + ' minutes';
+        this.seconds = this.getSeconds(this.diff) + ' seconds';
+      }
+    });
+  }
 
