@@ -115,3 +115,7 @@ One of the methods in the wrapper service:
       return this.httpClient.get('https://api.edamam.com/search?q=' + recipeValue +
         '&app_id=c8fcd435&app_key=0d914c61a22a113cab9faf1fb8a029a2&from=0&to=' + max + '&calories=' + minCalories + '-' + maxCalories);
     }
+
+And yes, I did learn how to show the code correctly on the github pages. All I need to do is tab them. 
+
+## Learnings and Issues with the Lesson
