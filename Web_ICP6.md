@@ -44,8 +44,19 @@ The next one demonstrates the error when recipe is not inputted. The recipe is t
 The next screenshot demonstrates an error message on a different page as well as the call for the injectable service I created to call HttpClient.get(). 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP6/Screenshots/1-12.PNG)
 
+Please disregard all the red underlining as the code compiled. I just wanted to use the latest Angular and I believe it wants me to use types when declaring a function. I am used to javascript where I do not have to explicitly declare the type. I also believe that the starter code did not have the return types in the functions
 
+## Important Code Snippets
 
+  export class HeaderComponent {
+    navbarOpen = false;
+  
+    toggleNavbar() {
+      this.navbarOpen = !this.navbarOpen;
+    }
+    constructor() {}
+  
+    }
 
 
 
