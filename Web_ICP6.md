@@ -1,1 +1,1 @@
-# App to Retrieve the Recipes and Find the Closest Venues
+# App to Retrieve the Recipes And Find the Closest Venues
