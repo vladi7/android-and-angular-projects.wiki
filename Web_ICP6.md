@@ -111,8 +111,7 @@ Getting the users location after permission was granted:
 
 One of the methods in the wrapper service:
 
-  getRecipies(recipeValue, maxCalories, minCalories, max) {
-    return this.httpClient.get('https://api.edamam.com/search?q=' + recipeValue +
-      '&app_id=c8fcd435&app_key=0d914c61a22a113cab9faf1fb8a029a2&from=0&to=' + max + '&calories=' + minCalories + '-' + maxCalories);
-  }
-
+    getRecipies(recipeValue, maxCalories, minCalories, max) {
+      return this.httpClient.get('https://api.edamam.com/search?q=' + recipeValue +
+        '&app_id=c8fcd435&app_key=0d914c61a22a113cab9faf1fb8a029a2&from=0&to=' + max + '&calories=' + minCalories + '-' + maxCalories);
+    }
