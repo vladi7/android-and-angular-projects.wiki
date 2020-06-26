@@ -119,3 +119,12 @@ One of the methods in the wrapper service:
 And yes, I did learn how to show the code correctly on the github pages. All I need to do is tab them. 
 
 ## Learnings and Issues with the Lesson
+
+My biggest issue with the lesson is probably known to you. My routing was not working properly when I deployed my first attempt to Firebase. After struggling for 2 hours, I decided to just give up and created a new project. I copied the content of the old one and tried it again. And everything indeed worked from the first time! I still don't know what the issue was.
+
+Another issue was on how to create a beautiful and resizable grid to make the design responsive. I decided to use bootstrap 4 and its new feature cards. It did make sense to me since each result is kind of a card. I believe I succeeded in making a good responsive pages.
+
+As I mentioned prior, I learned how to use Bootstrap 4 cards in this lesson. I also got used to making *ngFor loops and *ngIf statements. And I created a wrapper service for htmlService which made my code cleaner. And of course, I learned that I can make the 3rd party api calls from google firebase for free, but I can't do the same from google functions. 
+
+I believe I accomplished a lot in this lesson and hope you enjoy reading my GitHub wiki pages.
+ 
