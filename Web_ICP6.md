@@ -100,7 +100,14 @@ Nested for loop to get the categories of a venue:
           </div>
         </div>
 
+Getting the users location after permission was granted: 
 
+    window.navigator.geolocation.getCurrentPosition(
+      position => {
+        this.geolocationPosition = position;
+        this.currentLat = position.coords.latitude;
+        this.currentLong = position.coords.longitude;
+      });
 
 
 
