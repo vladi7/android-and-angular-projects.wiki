@@ -47,6 +47,7 @@ The next screenshot demonstrates an error message on a different page as well as
 Please disregard all the red underlining as the code compiled. I just wanted to use the latest Angular and I believe it wants me to use types when declaring a function. I am used to javascript where I do not have to explicitly declare the type. I also believe that the starter code did not have the return types in the functions
 
 ## Important Code Snippets
+The following is the code I use to toggle the header when using on mobile. 
 
   export class HeaderComponent {
     navbarOpen = false;
@@ -58,8 +59,46 @@ Please disregard all the red underlining as the code compiled. I just wanted to 
   
     }
 
+The following is used when calling a wrapper service for the HttpClient: 
 
+    this.getService.getPlaces(this.recipeValue, this.placeValue, this.max).
+        subscribe(respPlaces => {
+          const resp = 'response';
+          const venues = 'venues';
+          this.venueList = respPlaces[resp][venues];
+        }, error => {
+          this.errors = 'Error when submitting request. Check your input. Also, you might need to wait since the api calls are limited.';
+        });
 
+Nested for loop to get the categories of a venue:
+
+     <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-xs-6" *ngFor="let venue of venueList">
+          <div class="card bg-dark text-white" style="margin: 20px auto;">
+            <div *ngIf="venue.categories?.length > 0">
+            <div class="img-wrapper"  *ngFor="let category of venue.categories">
+              <img class="img-responsive" src="{{get_image_url(category.icon)}}">
+              <div class="img-overlay">
+                <a class="btn-md btn btn-outline-danger" target="_blank" href="http://maps.google.com/maps?saddr={{currentLat}},{{currentLong}}
+             &daddr={{venue.location.formattedAddress[0]}},{{venue.location.formattedAddress[1]}},{{venue.location.formattedAddress[2]}}">Find this {{category.name}} On Google Map</a>
+              </div>
+            </div>
+            </div>
+            <div *ngIf="venue.categories?.length == 0">
+              <div class="img-wrapper">
+                <img class="img-responsive" src="../../assets/google.png">
+                <div class="img-overlay">
+                  <a class="btn-md btn btn-outline-danger" target="_blank" href="http://maps.google.com/maps?saddr={{currentLat}},{{currentLong}}
+             &daddr={{venue.location.formattedAddress[0]}},{{venue.location.formattedAddress[1]}},{{venue.location.formattedAddress[2]}}">Find this place On Google Map</a>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="card-body">
+                <h5 class="card-title">{{venue.name | slice:0:30}}</h5>
+              </div>
+            </div>
+          </div>
+        </div>
 
 
 
