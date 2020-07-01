@@ -3,3 +3,29 @@
 ## Description
 In this ICP, we had a chance to develop very small functionality for the given MEAN stack application. MEAN stands for MongoDB(database), Express.js(used to simplify server configuration), Angular(our front end), and Node.js(the actual server). During this lesson, we could observe every part of this stack, but only made changes to express code and to angular code. For our exam project, we used a slightly different kind of stack, and people on internet call it FAN(which stands for Firebase, Angular, Node.js). We still used express.js to write the back end, but it is hosted as it is said serverless, which is in fact many servers decide which one can serve the request faster. Anyway, more on that in our exam project paper, let me get to the main point of this class: MEAN stack application. 
 
+## Screenshots and Explanation
+The first screenshot includes the express.js code as well as the UI for the system. In the express code, you may see the handling for the api requests:
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP7/Screenshots/1-1.PNG)
+
+The second screenshot is for the html code of the edit page. I copied the page from the create page and just added the default value with ngmodel. Also, you may see the ui before I save the changes: 
+ 
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP7/Screenshots/1-2.PNG)
+
+The third screenshot is the last part of edit page html code as well as UI after the update of the data with edit page:
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP7/Screenshots/1-3.PNG)
+
+The next screenshot is to demonstrate the api service. I did not make any functional changes, however, I did use it to test because my requests would not go through. After I changed the book.js everything worked. 
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP7/Screenshots/1-4.PNG)
+
+The next one is about the header that I created in the previous icp that I decided to utilize in this one as well. That is especially useful when using on a cellphone since it collapses and makes it really useful.  
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Web_ICP7/Screenshots/1-5.PNG)
+
+
+
+
+
+
