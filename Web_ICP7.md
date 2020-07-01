@@ -66,3 +66,11 @@ And the following is how I submit the form and navigate to the details(copied an
             });
         }   
 
+## Learnings and Issues with the Lesson
+The biggest issue that I encountered in this ICP was figuring out that I also have to edit routes/book.js. I spent at least 2 hours finding this out. I even installed postman that I used for work before to check whether I can hit the API's endpoints. The solution of the issue was pretty simple and I showed that in the screenshot section.
+I learned a lot in this class. I learned how to install and run MEAN application. I did have mongodb installed for my work as I am using it for my research application that is written in java and using tomcat servlet. I did notice the difference in performance, especially during the start of the application. With tomcat, I have around 600 records, and it is not noticeable when they load even in the beginning.
+However, with MEAN stack, it is very noticeable in the beginning but then it does take less time. 
+
+I believe I accomplished many things in this lesson, and hope I don't write too much text in these wikis. 
+
+
