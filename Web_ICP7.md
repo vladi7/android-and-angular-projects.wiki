@@ -54,3 +54,15 @@ I also added buttons in the table for each record to be able to delete and edit 
                       <td mat-cell *matCellDef="let element"> {{element.updated_date| date: 'dd/MM/yyyy'}} &nbsp;  <a class="btn btn-info" 
               [routerLink]="['/book-edit', element._id]">Edit Book Info </a> &nbsp;<a class="btn btn-danger" 
                 (click)="deleteBook(element._id)">Delete Book</a></td>
+
+And the following is how I submit the form and navigate to the details(copied and changed a little bit from book create):
+
+        //method to submit the form
+        onFormSubmit(form: NgForm) {
+          this.api.updateBook(this.id, form)
+            .subscribe(res => {
+              const id = res['_id'];
+              this.routerInject.navigate(['/book-details', id]);
+            });
+        }   
+
