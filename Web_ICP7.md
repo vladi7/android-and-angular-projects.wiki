@@ -44,8 +44,13 @@ I did not have to add much code. To send the update and delete requests I used t
         });
       });
 
-And this is how I get the default value in edit form:
+And this is how I get the default value in edit form(just one of the all):
 
       <input matInput placeholder="ISBN" formControlName="isbn"
                    [errorStateMatcher]="matcher" [(ngModel)]="book.isbn">
 
+I also added buttons in the table for each record to be able to delete and edit them straight from the table. 
+
+                      <td mat-cell *matCellDef="let element"> {{element.updated_date| date: 'dd/MM/yyyy'}} &nbsp;  <a class="btn btn-info" 
+              [routerLink]="['/book-edit', element._id]">Edit Book Info </a> &nbsp;<a class="btn btn-danger" 
+                (click)="deleteBook(element._id)">Delete Book</a></td>
