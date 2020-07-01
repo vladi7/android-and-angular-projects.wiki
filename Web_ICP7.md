@@ -44,5 +44,8 @@ I did not have to add much code. To send the update and delete requests I used t
         });
       });
 
+And this is how I get the default value in edit form:
 
+      <input matInput placeholder="ISBN" formControlName="isbn"
+                   [errorStateMatcher]="matcher" [(ngModel)]="book.isbn">
 
