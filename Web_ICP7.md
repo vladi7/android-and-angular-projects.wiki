@@ -28,21 +28,21 @@ The next one is about the header that I created in the previous icp that I decid
 ## Important Code Snippets
 
 I did not have to add much code. To send the update and delete requests I used the following code: 
-  //request to router to update the database entry with the new entry by id
-  router.put('/:id', function(req, res, next) {
-    Book.findByIdAndUpdate(req.params.id, req.body, function (err, post) {
-      if (err) return next(err);
-      res.json(post);
-    });
-  });
-  //request to router to delete the database entry by id
-  router.delete('/:id', function(req, res, next) {
-    Book.deleteOne({_id: req.params.id}, function (err, post) {
-      if (err) return next(err);
-      res.json(post);
-    });
-  });
 
+      //request to router to update the database entry with the new entry by id
+      router.put('/:id', function(req, res, next) {
+        Book.findByIdAndUpdate(req.params.id, req.body, function (err, post) {
+          if (err) return next(err);
+          res.json(post);
+        });
+      });
+      //request to router to delete the database entry by id
+      router.delete('/:id', function(req, res, next) {
+        Book.deleteOne({_id: req.params.id}, function (err, post) {
+          if (err) return next(err);
+          res.json(post);
+        });
+      });
 
 
 
