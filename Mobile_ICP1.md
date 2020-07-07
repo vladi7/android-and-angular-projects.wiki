@@ -67,3 +67,8 @@ Handler for logout button
             }
         });
 ```
+How I handled the history aspect, basically no history saved to avoid the situation to be able to login with a back button after logout.
+```xml
+ <activity android:name=".MainScreenActivity" android:noHistory="true"></activity>
+        <activity android:name=".MainActivity" android:noHistory="true">
+```
