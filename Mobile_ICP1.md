@@ -72,3 +72,9 @@ How I handled the history aspect, basically no history saved to avoid the situat
  <activity android:name=".MainScreenActivity" android:noHistory="true"></activity>
         <activity android:name=".MainActivity" android:noHistory="true">
 ```
+
+## Learnings and Issues with the Lesson
+
+The greatest issue I encountered was that I did not know how to move the elements in the android builder. After watching a few videos, I understood that my layout should be constraint, and I have to attach my constrains to each side of the app. That makes it simpler to move everything in the same time as well, however, the main purpose of it in my understanding is to create a responsive User Interface, so much like a bootstrap but in this case it has the builder. So it is really easy to just connect the walls. 
+
+I learned a few things about Android studio. Some of them I already talked about in prior paragraph. However, the biggest learning was is how easy it is to utilize my Java knowledge to build the android app. I did not notice much difference in java compared to desktop app. Another learning was that Android studio works pretty well on my laptop as well as emulator as I have 32GB ram, which is very nice as last time I tried Android studio, I did not install 32GB ram yet, and only had 8GB. And it was taking 1-2 minutes to only load the emulator. 
