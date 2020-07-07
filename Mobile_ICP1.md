@@ -38,3 +38,9 @@ Alert box for the error message with a counter of attempts left:
             AlertDialog.Builder alert  = new AlertDialog.Builder(this);
             alert.setMessage("Wrong Login Credentials! " + i +" attempts left");
             alert.setTitle("WRONG LOGIN/PASSWORD");```
+
+Redirecting to another page as was demonstrated in the ICP description:
+```java 
+Intent redirect = new Intent(MainActivity.this, MainScreenActivity.class);
+            startActivity(redirect);
+```
