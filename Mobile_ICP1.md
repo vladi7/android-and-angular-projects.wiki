@@ -55,3 +55,15 @@ loginButton.setOnClickListener(new View.OnClickListener() {
             }
         });
 ```
+Handler for logout button
+```java 
+
+ logoutButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+
+                Intent redirect = new Intent(MainScreenActivity.this, MainActivity.class);
+                startActivity(redirect);
+            }
+        });
+```
