@@ -27,4 +27,4 @@ And the last screenshot is about the java code for the view that logged in user 
 
 ## Important Code Snippets
 This is how I am getting the reference to the userName field on the front end:
-     userName = (EditText)findViewById(R.id.userNamePT);
+    `userName = (EditText)findViewById(R.id.userNamePT);` 
