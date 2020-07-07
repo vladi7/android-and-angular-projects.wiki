@@ -28,3 +28,13 @@ And the last screenshot is about the java code for the view that logged in user 
 ## Important Code Snippets
 This is how I am getting the reference to the userName field on the front end:
     `userName = (EditText)findViewById(R.id.userNamePT);` 
+
+The hardcoded check for the login/password pair
+`if(userName.equals("Vladi") && password.equals("00000"))`
+
+Alert box for the error message with a counter of attempts left:
+
+`AlertDialog.Builder alert  = new AlertDialog.Builder(this);
+
+            alert.setMessage("Wrong Login Credentials! " + i +" attempts left");
+            alert.setTitle("WRONG LOGIN/PASSWORD");`
