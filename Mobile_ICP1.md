@@ -34,6 +34,6 @@ The hardcoded check for the login/password pair
 
 Alert box for the error message with a counter of attempts left:
 
-'''java AlertDialog.Builder alert  = new AlertDialog.Builder(this);
+```java AlertDialog.Builder alert  = new AlertDialog.Builder(this);
             alert.setMessage("Wrong Login Credentials! " + i +" attempts left");
-            alert.setTitle("WRONG LOGIN/PASSWORD");'''
+            alert.setTitle("WRONG LOGIN/PASSWORD");```
