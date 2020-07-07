@@ -25,5 +25,6 @@ And the last screenshot is about the java code for the view that logged in user 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP1/Screenshots/1-6.PNG)
 
 
-
-
+## Important Code Snippets
+This is how I am getting the reference to the userName field on the front end:
+     userName = (EditText)findViewById(R.id.userNamePT);
