@@ -44,3 +44,14 @@ Redirecting to another page as was demonstrated in the ICP description:
 Intent redirect = new Intent(MainActivity.this, MainScreenActivity.class);
             startActivity(redirect);
 ```
+
+The click listener for login button: 
+
+```java 
+loginButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                validateLoginPassword(userName.getText().toString(), password.getText().toString());
+            }
+        });
+```
