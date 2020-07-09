@@ -38,6 +38,14 @@ And this is how I pass the string to be send to the next view:
 This code snipped is showing how I send the email as well as a reference from stackoverflow on how to send the email properly. 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP2/Screenshots/2-2.PNG)
 
-
+And this is how I handled the call to submit
+```java
+        orderButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                submitOrder(v);
+            }
+        });
+```
 
 
