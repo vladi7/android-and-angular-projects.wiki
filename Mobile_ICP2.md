@@ -48,4 +48,24 @@ And this is how I handled the call to submit
         });
 ```
 
+##Learnings and Issues with the Lesson
 
+I learned how to use multiple elements of android studio including the sending the email directly from the app. I also learned how to transmit the information when switch a view. I also learned how to insert an image with ImageView in the builder . And, of course, I added the icon for  the app: 
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP2/Screenshots/3-1.PNG)
+
+The greatest issue I encountered was the radio button that did not wish to work. I am still not sure why it does not work by default, but when I added the boolean flag and check the last state of it like that: 
+```java  
+if(rButton){
+                    rSendEmail.setChecked(false);
+                    rButton = false;
+                    System.out.println("1");
+                }
+                else{
+                    rSendEmail.setChecked(true);
+                    rButton = true;
+                    System.out.println("2");
+                }
+
+```
+
+it did work well. The mixing two layouts was a little problematic as well, but I believe I overcame all the obstacles and created a good app. 
