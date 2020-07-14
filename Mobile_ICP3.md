@@ -79,6 +79,8 @@ And this code snippet is about how I create the earthquakes and add them to the 
                 eqs.add(eq);
             }
 ```
+
+And this code snippet is how I enable the app to connect to the internet.
 ```xml
     <uses-permission android:name="android.permission.INTERNET" />
 ```
