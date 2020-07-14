@@ -85,3 +85,5 @@ And this code snippet is how I enable the app to connect to the internet.
     <uses-permission android:name="android.permission.INTERNET" />
 ```
 
+## Learnings and Issues with the Lesson
+
