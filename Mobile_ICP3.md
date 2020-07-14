@@ -18,3 +18,10 @@ And the last screenshot shows the last part of the query handler, where I actual
 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP3/Screenshots/3.PNG)
 
+## Important Code Snippets
+'''java
+//intent to get the web broser display the particular url with earthquake data
+                Intent intent = new Intent(Intent.ACTION_VIEW, earthquakeUri);
+                //start that activity
+                startActivity(intent);
+'''
