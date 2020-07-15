@@ -87,3 +87,6 @@ And this code snippet is how I enable the app to connect to the internet.
 
 ## Learnings and Issues with the Lesson
 
+In this lesson, I learned how to send REST Requests from Android App. I also learned how to handle the json data that was sent back. That was an easy lesson, however, it is very useful as the interaction with REST services is very useful in both Mobile and Web Applications. 
+
+Also, I encountered a few issues. My main issue was how to handle the json response efficiently. I used StringBuilder for that purpose. And I also utilized a JSONArray. 
