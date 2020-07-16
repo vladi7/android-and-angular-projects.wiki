@@ -25,3 +25,11 @@ The forth screenshot is about the location, and this part was the most complex o
 And the last screenshot is about how I saved the file. You may see the arrayOfBytes there with a size of the length of the file I read. I prefer to put a fixed number there to avoid buffer overflow, but as I read about android, I think it is pretty save to put iot there. 
 
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP4/Screenshots/5.PNG)
+
+## Important Code Snippets
+The following code snippet is how I get the custom marker on the map: 
+```java 
+  mMap.addMarker(new MarkerOptions().position(new LatLng(lastKnownLocation.getLatitude(),lastKnownLocation.getLongitude() )).icon(BitmapDescriptorFactory.fromResource(R.drawable.small_marker))
+                                        .title("Loc"))
+                                        .setSnippet("Latitude: " + lastKnownLocation.getLatitude() + ", Longitude:" + lastKnownLocation.getLongitude());
+```
