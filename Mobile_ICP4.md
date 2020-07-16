@@ -52,3 +52,9 @@ The next code snippet is how to get the permission for the camera.
             requestPermissions(new String[]{android.Manifest.permission.CAMERA}, MY_CAMERA_REQUEST_CODE);
         }
 ```
+
+## Learnings and Issues with the Lesson
+
+One issue that I had was to put a custom marker on the map. I decided to put UMKC roo on it, but it was a little complex to solve. But it turned out to be really easy, I just had to put this logo in a method from MarkerOptions, and then it actually worked. ANother issue, probably the greatest one, was the connection problem between my android phone and android studio. Something happen to my driver, so I had to actually build and download the .apk file. I actually had to create a key, I did not get into the details, but it really looked as SSL key creation(I did some of that for my job before). 
+
+As I mentioned before, I learned a lot about how to deal with Hardware. My next step would be learning how to deal with WIFI and write some useful analytical tool. I also learned how to create linear layout directly from java code.
