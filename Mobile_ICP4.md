@@ -46,3 +46,9 @@ The following is about audio creation. It is very important to maintain the orde
         //set the encoder
         mRecorder.setAudioEncoder(MediaRecorder.AudioEncoder.AMR_NB);
 ```
+The next code snippet is how to get the permission for the camera.
+```java 
+ if (checkSelfPermission(android.Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{android.Manifest.permission.CAMERA}, MY_CAMERA_REQUEST_CODE);
+        }
+```
