@@ -6,4 +6,22 @@ In this lesson, I had to learn how to use various parts of Android hardware when
 
 ## Screenshots and Explanation
 
+In the first screenshot you may observe how I record from mic. I used the link from developer.android website to accomplish that and referenced that in code.
+
 ![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP4/Screenshots/1.PNG)
+
+The second screenshot is actually about how Audio Recording layout looks like. The starter code was actually useful as I learned how to build the gui from Java code. 
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP4/Screenshots/2.PNG)
+
+The third screenshot is about taking a photo. I did not have to write a lot of code for it, as it already contained all the code except for permission checker. 
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP4/Screenshots/3.PNG)
+
+The forth screenshot is about the location, and this part was the most complex one. At the top of the code a reference the developer.android website where the was a great explanation on how to do maps. I also added a UMKC emblem as a marker. 
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP4/Screenshots/4.PNG)
+
+And the last screenshot is about how I saved the file. You may see the arrayOfBytes there with a size of the length of the file I read. I prefer to put a fixed number there to avoid buffer overflow, but as I read about android, I think it is pretty save to put iot there. 
+
+![](https://github.com/vladi7/WebMobile-2020Summer/blob/master/Mobile_ICP4/Screenshots/5.PNG)
