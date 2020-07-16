@@ -33,3 +33,16 @@ The following code snippet is how I get the custom marker on the map:
                                         .title("Loc"))
                                         .setSnippet("Latitude: " + lastKnownLocation.getLatitude() + ", Longitude:" + lastKnownLocation.getLongitude());
 ```
+
+The following is about audio creation. It is very important to maintain the order as below, as the app will crash otherwise
+```java 
+  mRecorder = new MediaRecorder();
+        //set the source for recording(MIC)
+        mRecorder.setAudioSource(MediaRecorder.AudioSource.MIC);
+        //set the output format
+        mRecorder.setOutputFormat(MediaRecorder.OutputFormat.THREE_GPP);
+        //set the filename of the output file
+        mRecorder.setOutputFile(mFileName);
+        //set the encoder
+        mRecorder.setAudioEncoder(MediaRecorder.AudioEncoder.AMR_NB);
+```
