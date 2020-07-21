@@ -129,3 +129,8 @@ And the xml code in Android Manifest to not save the history to avoid using back
 ```xml
  <activity android:name=".HomeActivity" android:noHistory="true"/>
 ```
+
+## Learnings and Issues with the Lesson
+My greatest issue was to understand how relative layout works. I was not able to change it directly from the builder but rather had to edit the xml code to add two buttons. Another issue was about the connection of android studio to firebase. I could not understand that the Firebase console was actually waiting on me to start the application and verify that the connection works. I think it is a useful feature that provides extra security.
+
+In this lesson, I learned how to use SQLLite and Firebase and how to connect those to databases/storages to the Android Application. I also learned how to use Fireauth to enable login in Android Application. And, of course, I learned how to change the Relative Layout. 
