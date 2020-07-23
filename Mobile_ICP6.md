@@ -2,7 +2,7 @@
 
 ## Description
 
-In this lesson, I learned two things. One was about how to convert the speech into a String with Android. And another one was how to convert a string into the speech with android.
+In this lesson, I learned two things. One was about how to convert the speech into a String with Android. And another one was how to convert a string into the speech with android. I knew many of these things before but just did not get a chance to actually write a speech recognition app. 
 
 ## Screenshots and Explanation
 
